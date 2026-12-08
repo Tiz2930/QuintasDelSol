@@ -2,7 +2,38 @@
 @import "tailwindcss";
 @import "bootstrap-icons/font/bootstrap-icons.css";
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-    font-family: "Poppins", sans-serif;
-    background-color: #102D46;
+  font-family: "Poppins", sans-serif;
+  background-color: #102D46;
+}
+
+/* Movimiento horizontal continuo de ambas olas sin cortes */
+.btn-ola-qds .ola-onda-trasera {
+  animation: ola-horizontal-izq 3.4s linear infinite;
+}
+
+.btn-ola-qds .ola-onda-delantera {
+  animation: ola-horizontal-der 2.5s linear infinite;
+}
+
+@keyframes ola-horizontal-izq {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes ola-horizontal-der {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
 }
