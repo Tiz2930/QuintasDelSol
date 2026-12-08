@@ -12,7 +12,8 @@ const Footer = () => {
               ¿Listo para reservar tu fecha?
             </h2>
             <p className="text-[#F3EDE2] mt-2 text-sm sm:text-base">
-              Escribinos por WhatsApp y te respondemos disponibilidad al instante.
+              Escribinos por WhatsApp y te respondemos disponibilidad al
+              instante.
             </p>
           </div>
           <a
@@ -33,7 +34,10 @@ const Footer = () => {
           <img src={Logo} alt="Quintas del Sol" className="w-24" />
         </a>
 
-        <p>© {new Date().getFullYear()} Quintas del Sol · Olavarría, Buenos Aires.</p>
+        <p>
+          © {new Date().getFullYear()} Quintas del Sol · <span>Olavarría</span>,{" "}
+          <span>Buenos Aires</span>.
+        </p>
 
         <div className="flex items-center gap-4 text-lg text-white">
           <a
