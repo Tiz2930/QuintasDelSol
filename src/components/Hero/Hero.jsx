@@ -15,13 +15,13 @@ const Hero = () => {
             {/* Capa oscura para que resalte el texto blanco */}
             <div className="absolute inset-0 bg-black/50" />
 
-            <div className="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 items-center px-4 sm:px-12">
+            <div className="relative z-10 max-w-7xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 items-center gap-6 md:gap-0 px-4 sm:px-12">
                 {/* Imagen */}
                 <div className="flex justify-center">
                     <motion.img
                         src={Logo}
                         alt="Logo de Quintas del Sol"
-                        className="w-72 sm:w-80 md:w-[420px] object-contain"
+                        className="w-64 max-w-[80vw] sm:w-80 md:w-[420px] object-contain"
                         variants={slipeUp(0.2)}
                         initial="initial"
                         animate="animate"
@@ -29,9 +29,9 @@ const Hero = () => {
                 </div>
 
                 {/* Textos */}
-                <div className="text-white p-6 sm:p-10">
+                <div className="text-white text-center md:text-left p-4 sm:p-10">
                     <motion.h1
-                        className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight"
+                        className="text-xl sm:text-4xl lg:text-5xl font-bold leading-tight"
                         variants={slipeUp(0.4)}
                         initial="initial"
                         animate="animate"
@@ -40,7 +40,7 @@ const Hero = () => {
                     </motion.h1>
 
                     <motion.p
-                        className="py-4 text-base sm:text-lg text-white/90"
+                        className="py-4 text-sm sm:text-lg text-white/90"
                         variants={slipeUp(0.6)}
                         initial="initial"
                         animate="animate"
@@ -50,7 +50,7 @@ const Hero = () => {
                     </motion.p>
 
                     <motion.div
-                        className="pt-2"
+                        className="pt-2 flex justify-center md:justify-start"
                         variants={slipeUp(0.8)}
                         initial="initial"
                         animate="animate"

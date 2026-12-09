@@ -12,7 +12,8 @@ const Footer = () => {
               ¿Listo para reservar tu fecha?
             </h2>
             <p className="text-[#F3EDE2] mt-2 text-sm sm:text-base">
-              Escribinos por WhatsApp y te respondemos disponibilidad al instante.
+              Escribinos por WhatsApp y te respondemos disponibilidad al
+              instante.
             </p>
           </div>
           <a
