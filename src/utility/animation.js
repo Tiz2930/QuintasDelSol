@@ -30,3 +30,5 @@ export const fadeInUp = (delay = 0) => ({
   },
   viewport: { once: true, amount: "some" },
 });
+
+export const slipeUp = slideUp;
