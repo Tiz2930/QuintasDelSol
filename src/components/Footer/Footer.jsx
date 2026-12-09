@@ -33,7 +33,7 @@ const Footer = () => {
           <img src={Logo} alt="Quintas del Sol" className="w-24" />
         </a>
 
-        <p>© {new Date().getFullYear()} Quintas del Sol · Olavarría, Buenos Aires.</p>
+        <p>©2027 Quintas del Sol · Olavarría, Buenos Aires.</p>
 
         <div className="flex items-center gap-4 text-lg text-white">
           <a

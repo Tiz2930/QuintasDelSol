@@ -10,6 +10,7 @@ const modalidades = [
     precio: "$100.000",
     unidad: "/ día",
     subtitulo: "Lunes a domingo · Jornada completa",
+    seña: "Seña de $20.000",
     destacado: false,
     items: [
       "Ingreso 10:00 hs · Egreso 21:00 hs",
@@ -25,6 +26,7 @@ const modalidades = [
     precio: "$80.000",
     unidad: "/ día",
     subtitulo: "Estadía mínima de 3 días",
+    seña: "Seña de $20.000",
     destacado: true,
     items: [
       "Estadía completa a partir de 3 días",
@@ -61,11 +63,10 @@ const Precios = () => {
             <motion.div
               key={plan.id}
               {...fadeInUp(0.15 + index * 0.1)}
-              className={`rounded-3xl p-8 flex flex-col justify-between border transition-all duration-300 ${
-                plan.destacado
-                  ? "bg-[#102D46] text-white border-[#39769D] shadow-xl shadow-[#102D46]/20"
-                  : "bg-white text-[#102D46] border-[#102D46]/10 hover:border-[#39769D]/50 shadow-md"
-              }`}
+              className={`rounded-3xl p-8 flex flex-col justify-between border transition-all duration-300 ${plan.destacado
+                ? "bg-[#102D46] text-white border-[#39769D] shadow-xl shadow-[#102D46]/20"
+                : "bg-white text-[#102D46] border-[#102D46]/10 hover:border-[#39769D]/50 shadow-md"
+                }`}
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3">
@@ -82,35 +83,34 @@ const Precios = () => {
                     {plan.precio}
                   </span>
                   <span
-                    className={`text-sm font-medium ${
-                      plan.destacado ? "text-[#8DC8E8]" : "text-[#102D46]/65"
-                    }`}
+                    className={`text-sm font-medium ${plan.destacado ? "text-[#8DC8E8]" : "text-[#102D46]/65"
+                      }`}
                   >
                     {plan.unidad}
                   </span>
                 </div>
 
                 <p
-                  className={`text-sm mt-1.5 font-medium ${
-                    plan.destacado ? "text-[#8DC8E8]" : "text-[#39769D]"
-                  }`}
+                  className={`text-sm mt-1.5 font-medium ${plan.destacado ? "text-[#8DC8E8]" : "text-[#39769D]"
+                    }`}
                 >
                   {plan.subtitulo}
                 </p>
+                <p className={`text-sm mt-1.5 font-medium ${plan.destacado ? "text-[#8DC8E8]" : "text-[#39769D]"
+                  }`}
+                >{plan.seña}</p>
 
                 <ul
-                  className={`space-y-3.5 mt-6 pt-6 border-t text-sm ${
-                    plan.destacado
-                      ? "border-white/15 text-[#F3EDE2]"
-                      : "border-[#102D46]/10 text-[#102D46]/85"
-                  }`}
+                  className={`space-y-3.5 mt-6 pt-6 border-t text-sm ${plan.destacado
+                    ? "border-white/15 text-[#F3EDE2]"
+                    : "border-[#102D46]/10 text-[#102D46]/85"
+                    }`}
                 >
                   {plan.items.map((item, idx) => (
                     <li key={idx} className="flex items-start gap-2.5">
                       <i
-                        className={`bi bi-check-circle-fill mt-0.5 ${
-                          plan.destacado ? "text-[#8DC8E8]" : "text-[#39769D]"
-                        }`}
+                        className={`bi bi-check-circle-fill mt-0.5 ${plan.destacado ? "text-[#8DC8E8]" : "text-[#39769D]"
+                          }`}
                       />
                       <span>{item}</span>
                     </li>

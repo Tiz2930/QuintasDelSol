@@ -39,18 +39,6 @@ const comodidadesList = [
     titulo: "Cocina equipada",
     descripcion: "Heladera con freezer, cocina y vajilla completa.",
   },
-  {
-    id: 7,
-    icon: "bi-car-front",
-    titulo: "Estacionamiento",
-    descripcion: "Ingreso vehicular al parque para varios autos.",
-  },
-  {
-    id: 8,
-    icon: "bi-shield-check",
-    titulo: "Privacidad total",
-    descripcion: "Parque cerrado para mayor comodidad durante la estadía",
-  },
 ];
 
 const Comodidades = () => {
@@ -70,7 +58,7 @@ const Comodidades = () => {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {comodidadesList.map((item, index) => (
             <motion.div
               key={item.id}
